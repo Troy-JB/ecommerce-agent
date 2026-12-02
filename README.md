@@ -1,5 +1,8 @@
 基于大语言模型构建的智能客服系统
 
+<img width="1920" height="911" alt="Snipaste_2026-08-24_12-27-04" src="https://github.com/user-attachments/assets/26090d31-a2c6-4b66-a15a-fe07f9fb9c11" />
+<img width="1920" height="907" alt="Snipaste_2026-08-24_12-28-10" src="https://github.com/user-attachments/assets/15723bcb-dc25-4e28-8aaf-cc653219f9bb" />
+
 一个基于 FastAPI + Vue 3 的前后端分离智能客服系统，覆盖 Agent 与 RAG 在客服场景的主流落地形态。
 支持 DeepSeek 在线 API 与本地 Ollama 两类模型服务，包含通用问答、深度思考、联网检索、本地知识库问答，
 以及基于 Neo4j + GraphRAG + LangGraph 的电商智能体。
